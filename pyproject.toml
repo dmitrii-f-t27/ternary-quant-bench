@@ -1,0 +1,28 @@
+[project]
+name = "ternary-quant-bench"
+version = "0.1.0"
+description = "Reproducible Apple Silicon M4 quantization benchmark comparing FP16, INT8 (Q8_0), INT4 (Q4_K_M), and packed 1.58-bit Ternary (TQ1_0 / TQ2_0) GGUF kernels on ~1.5B-1.7B open LLMs."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "gguf>=0.10.0",
+    "huggingface-hub>=0.26.0",
+    "ipykernel>=6.29.0",
+    "jupyter>=1.1.0",
+    "matplotlib>=3.9.0",
+    "nbconvert>=7.16.0",
+    "nbformat>=5.10.0",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "protobuf>=4.25.0",
+    "pytest>=8.0.0",
+    "safetensors>=0.4.5",
+    "sentencepiece>=0.2.0",
+    "torch>=2.4.0",
+    "transformers>=4.46.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
