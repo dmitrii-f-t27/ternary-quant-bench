@@ -90,8 +90,10 @@ All numbers below come directly from [`results/benchmark_results.json`](results/
 - `llama.cpp` CLI tools (`brew install llama.cpp`, verified on `b8500` / `342d6125b`)
 - Python `>= 3.11` and [`uv`](https://docs.astral.sh/uv/) (or standard `venv` + `pip`)
 
-### 1. Environment Setup
+### 1. Clone & Environment Setup
 ```bash
+git clone https://github.com/dmitrii-f-t27/ternary-quant-bench.git
+cd ternary-quant-bench
 uv venv --python 3.12 .venv
 uv pip install --python .venv/bin/python -r requirements.txt
 ```

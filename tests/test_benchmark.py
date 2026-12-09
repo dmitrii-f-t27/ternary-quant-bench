@@ -181,4 +181,7 @@ def test_docs_consistent_with_measured_json(results_data: dict) -> None:
         assert tq2_tg in text, f"{doc_name} missing verified QAT-TQ2_0 decode speed {tq2_tg}"
         assert tq2_ppl in text, f"{doc_name} missing verified QAT-TQ2_0 PPL {tq2_ppl}"
         assert f16_ppl in text, f"{doc_name} missing verified F16 PPL {f16_ppl}"
+        assert "https://github.com/dmitrii-f-t27/ternary-quant-bench" in text
+        assert "<GITHUB_REPO_URL>" not in text
+
 

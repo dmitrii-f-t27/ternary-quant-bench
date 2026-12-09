@@ -23,6 +23,9 @@ dependencies = [
     "transformers>=4.46.0",
 ]
 
+[project.urls]
+Repository = "https://github.com/dmitrii-f-t27/ternary-quant-bench"
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-v"

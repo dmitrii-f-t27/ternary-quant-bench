@@ -28,7 +28,7 @@ Four concrete engineering takeaways:
 3. **1.58-bit is a training regime, never a PTQ flag:** Applying `TQ2_0` directly to dense `F16` weights (`PTQ-TQ2_0`) explodes perplexity from 9.62 to 1.77M. Quantization-Aware Training is non-negotiable.
 4. **Honest trade-offs at sub-2B scale:** Untied 131K-vocab embeddings + LM head make up 32.2% of parameters (raising effective bpw from 2.06 to 3.18), and `Q4_K_M` still holds a clear perplexity advantage (9.83 vs. 14.54) plus mature Metal GPU shaders (92.4 tok/s).
 
-Full code, raw JSON, executed notebook, charts, and pytest validation suite: `<GITHUB_REPO_URL>`
+Full code, raw JSON, executed notebook, charts, and pytest validation suite: https://github.com/dmitrii-f-t27/ternary-quant-bench
 
 #MachineLearning #LLM #Quantization #AppleSilicon #InferenceOptimization #SystemsEngineering #LlamaCpp
 
@@ -58,6 +58,6 @@ Full code, raw JSON, executed notebook, charts, and pytest validation suite: `<G
 3. **1.58-bit — это режим обучения (QAT), а не флаг post-training квантизации:** прямая квантизация плотных FP16-весов в `TQ2_0` (`PTQ-TQ2_0`) взрывает PPL с 9.62 до 1.77 млн. Без QAT тернарные веса не работают.
 4. **Честные компромиссы на масштабе <2B:** несвязанные `embed_tokens` + `lm_head` со словарём 131K занимают 32.2% всех параметров модели (поднимая эффективный bpw с 2.06 до 3.18), а 4-битный `Q4_K_M` пока заметно выигрывает по качеству (PPL 9.83 против 14.54) и имеет готовые шейдеры под Metal GPU (92.4 tok/s).
 
-Репозиторий со скриптами воспроизведения, сырым JSON, выполненным Jupyter-ноутбуком, графиками и `pytest`-тестами: `<GITHUB_REPO_URL>`
+Репозиторий со скриптами воспроизведения, сырым JSON, выполненным Jupyter-ноутбуком, графиками и `pytest`-тестами: https://github.com/dmitrii-f-t27/ternary-quant-bench
 
 #LLM #Quantization #AppleSilicon #LlamaCpp #MLSystems #Inference #EdgeAI
